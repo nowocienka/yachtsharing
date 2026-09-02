@@ -1,29 +1,57 @@
-# vue-project
+# YachtSharing
 
-This template should help get you started developing with Vue 3 in Vite.
+YachtSharing is a yacht-sharing and rental web application built with Vue.js and Vite.
 
-## Recommended IDE Setup
+The project focuses on building a responsive user interface using reusable Vue components and serves as a foundation for a more complete yacht rental platform.
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Live Demo
 
-## Customize configuration
+[View YachtSharing application](https://www.kamilnowocien.pl/yachtsharing/)
 
-See [Vite Configuration Reference](https://vitejs.dev/config/).
+## Features
 
-## Project Setup
+- Multi-page application interface
+- Yacht listing and presentation
+- Reusable Vue components
+- Application navigation
+- Responsive user interface
 
-```sh
+## Tech Stack
+
+- Vue.js
+- JavaScript
+- Vite
+- HTML5
+- CSS
+
+## Screenshots
+
+Screenshots will be added soon.
+
+## Planned Development
+
+The project is planned to be expanded with:
+
+- user registration and authentication
+- user accounts
+- backend REST API
+- database integration
+- yacht availability management
+- reservation functionality
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/nowocienka/yachtsharing.git
+cd yachtsharing
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
 ```
 
-### Compile and Minify for Production
+##Project Status
 
-```sh
-npm run build
-```
+🚧 In development
+
+The current version focuses on the frontend interface. Authentication, persistent data storage and additional platform functionality are planned for further development.
